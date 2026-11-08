@@ -1,4 +1,4 @@
-FROM quay.io/fedora/fedora-bootc:44
+FROM quay.io/fedora/fedora-bootc:45
 
 RUN dnf -y update \
     && dnf -y install avahi avahi-tools bindfs btop cadaver certbot dbus-daemon \
